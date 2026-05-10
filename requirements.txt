@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+gradio>=4.44.0
+python-dotenv>=1.0.1
+requests>=2.32.3
+openai>=1.55.0
+gTTS>=2.5.4
+pypdf>=5.1.0
+uvicorn>=0.32.0
